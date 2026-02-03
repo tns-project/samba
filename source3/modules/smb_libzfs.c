@@ -360,7 +360,6 @@ static bool mp_to_dataset_name(const char *mp, char *name_out, size_t bufsz)
 	// trim off the ctldir
 	*ptr = '\0';
 	return true;
-#endif
 }
 
 static zfs_handle_t *fget_zhandle(libzfs_handle_t *lz, dev_t *dev_id, int fd)
